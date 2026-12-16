@@ -24,6 +24,7 @@
         <sentinel-contract.version>1.0.0</sentinel-contract.version>
         <jacoco.version>0.8.12</jacoco.version>
         <coverage.minimum>0.80</coverage.minimum>
+        <testcontainers.version>1.21.3</testcontainers.version>
     </properties>
 
     <dependencies>
@@ -95,6 +96,9 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <classifier>exec</classifier>
+                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.jacoco</groupId>
@@ -106,6 +110,11 @@
                         <goals>
                             <goal>prepare-agent</goal>
                         </goals>
+                        <configuration>
+                            <includes>
+                                <include>com/meridian/sentinel/converter/**</include>
+                            </includes>
+                        </configuration>
                     </execution>
                     <execution>
                         <id>coverage-check</id>

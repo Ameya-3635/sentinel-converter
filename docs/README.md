@@ -1,11 +1,12 @@
 # sentinel-converter documentation
 
+The repository [README](../README.md) provides the component overview and
+current phase status. Operational steps are in the [runbook](./runbook.md).
+
 The editable design and plan documents for this repository are:
 
 - [Low-level design](./LLD_sentinel-converter.md)
 - [Implementation plan](./IMPLEMENTATION_PLAN_sentinel-converter.md)
-
-This folder will hold `runbook.md` (written in Phase 8).
 
 ## Planned Java hierarchy
 
@@ -32,8 +33,11 @@ src/main/java/com/meridian/sentinel/converter/
 │   ├── LimitGuardMapper.java
 │   ├── StatusRules.java
 │   └── Timestamps.java
-├── action/
-│   └── ActionDerivationService.java
+├── derivation/
+│   ├── ActionDerivationService.java
+│   ├── DerivedEvent.java
+│   ├── DerivedFinalState.java
+│   └── DerivedFinalStateWriter.java
 ├── envelope/
 │   ├── EnvelopeFactory.java
 │   ├── MessageIdFactory.java
@@ -50,7 +54,7 @@ src/main/java/com/meridian/sentinel/converter/
     └── ManifestDiff.java
 ```
 
-These files are planned, not yet implemented. Contract models, builders,
+The hierarchy above includes planned and implemented files. Contract models, builders,
 serializers, parsers, validators, and Kafka conventions come from the
 `sentinel-contract` dependency and are not recreated in this project. Focused
 tests will accompany the implementation.
@@ -61,10 +65,10 @@ The hierarchy is organized by package, not by phase. The planned phases are:
 
 | Phase | Scope |
 |---|---|
-| 0 | Bootstrap, Maven configuration, mock data, `ConverterApplication` and smoke test |
-| 1 | Configuration, core model, LedgerOne and WatchTower |
-| 2 | TradeFix and LimitGuard |
-| 3 | Action derivation |
+| 0 | DONE: Bootstrap, Maven configuration, mock data, `ConverterApplication` and smoke test |
+| 1 | DONE: Configuration, core model, LedgerOne and WatchTower |
+| 2 | DONE: TradeFix and LimitGuard |
+| 3 | DONE: Action derivation |
 | 4 | Contract-backed envelope creation, validation and JSONL output |
 | 5 | Publishing, barriers, CLI and scripts |
 | 6 | Dual-run comparison and reconciliation |

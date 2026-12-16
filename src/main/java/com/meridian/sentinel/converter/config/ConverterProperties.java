@@ -290,7 +290,7 @@ public class ConverterProperties {
     }
 
     public static final class Barrier {
-        private boolean enabled = true;
+        private boolean enabled = false;
         @NotNull
         private Map<String, String> groupIds = new HashMap<>(Map.of(
                 "sign", "",

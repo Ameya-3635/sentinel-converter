@@ -62,7 +62,7 @@ class ConverterPropertiesTest {
             assertThat(properties.getKafka().getPartitions()).isEqualTo(3);
             assertThat(properties.getKafka().getSendTimeoutMs()).isEqualTo(10_000);
             assertThat(properties.getKafka().getAcks()).isEqualTo("all");
-            assertThat(properties.getBarrier().isEnabled()).isTrue();
+            assertThat(properties.getBarrier().isEnabled()).isFalse();
             assertThat(properties.getBarrier().getGroupIds())
                     .containsKeys("sign", "alert", "breach");
             assertThat(properties.getBarrier().getPollIntervalMs()).isEqualTo(1_000);

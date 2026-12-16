@@ -316,7 +316,7 @@ All keys live in `config/application.yml` with overrides in `application-dual-ru
 | `converter.kafka.partitions` | `3` | For created topics |
 | `converter.kafka.send-timeout-ms` | `10000` | |
 | `converter.kafka.acks` | `all` | |
-| `converter.barrier.enabled` | `true` | |
+| `converter.barrier.enabled` | `false` until feed-service consumer group ids are configured | |
 | `converter.barrier.group-ids.sign`, `.alert`, `.breach` | set when the feed service names them | **to confirm** |
 | `converter.barrier.poll-interval-ms` | `1000` | |
 | `converter.barrier.timeout-s` | `120` | |

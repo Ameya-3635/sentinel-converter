@@ -1,3 +1,8 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+
 converter:
   legacy-dir: data/legacy
   output-dir: out
@@ -28,7 +33,7 @@ converter:
     send-timeout-ms: 10000
     acks: all
   barrier:
-    enabled: true
+    enabled: false
     group-ids:
       sign: ""
       alert: ""
