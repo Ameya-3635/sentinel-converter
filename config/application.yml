@@ -1,0 +1,50 @@
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+
+converter:
+  legacy-dir: data/legacy
+  output-dir: out
+  days: []
+  batch-size: 50
+  generated-at-time: "19:00:00"
+  contract-version: "1.0"
+  contract:
+    validate-formats: true
+  initial-status:
+    default: OPEN
+    PNL_SIGNOFF: PENDING
+  closing-statuses:
+    - SIGNED
+    - JUSTIFIED
+    - CLOSED
+    - RESOLVED
+  timezone-assumption:
+    limitguard-credit: UTC
+  on-regression: FAIL
+  limitguard:
+    require-context: true
+  kafka:
+    bootstrap-servers: 127.0.0.1:9092
+    topic-suffix: ""
+    create-topics: false
+    partitions: 3
+    send-timeout-ms: 10000
+    acks: all
+  barrier:
+    enabled: false
+    group-ids:
+      sign: ""
+      alert: ""
+      breach: ""
+    poll-interval-ms: 1000
+    timeout-s: 120
+  compare:
+    kafka-schema: sentinel
+    dual-schema: sentinel_dual
+    jdbc-url: ""
+    user: ""
+    password: ""
+    manifest: data/expected/expected_dual_run_differences.csv
+    kafka-state: initial

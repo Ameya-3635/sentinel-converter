@@ -1,0 +1,7 @@
+converter:
+  kafka:
+    topic-suffix: .dual
+    create-topics: true
+  compare:
+    kafka-schema: sentinel
+    dual-schema: sentinel_dual

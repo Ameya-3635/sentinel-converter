@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<context businessDate="2026-11-04">
+  <breach id="LG-RA-700104"><limit name="RATES-L1-31" riskType="VEGA" level="TIER0" ccy="USD"/><limit name="RATES-L2-19" riskType="IR_DELTA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700106"><limit name="EQUITY-L3-35" riskType="JTD" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-EQ-700108"><limit name="EQUITY-L2-78" riskType="JTD" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-CR-700112"><limit name="CREDIT-L1-89" riskType="IR_DELTA" level="TIER1" ccy="USD"/><limit name="CREDIT-L3-88" riskType="JTD" level="TIER0" ccy="USD"/><limit name="CREDIT-L1-37" riskType="VEGA" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-RA-700116"><limit name="RATES-L1-18" riskType="VEGA" level="TIER1" ccy="CHF"/><limit name="RATES-L3-97" riskType="JTD" level="LOCAL" ccy="CHF"/><limit name="RATES-L3-53" riskType="IR_DELTA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-RA-700119"><limit name="RATES-L1-18" riskType="IR_DELTA" level="TIER1" ccy="GBP"/><limit name="RATES-L1-66" riskType="VEGA" level="TIER1" ccy="GBP"/><limit name="RATES-L1-94" riskType="VEGA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-CR-700123"><limit name="CREDIT-L3-56" riskType="VEGA" level="TIER1" ccy="AUD"/><limit name="CREDIT-L2-77" riskType="JTD" level="TIER1" ccy="GBP"/><limit name="CREDIT-L1-94" riskType="IR_DELTA" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-CR-700126"><limit name="CREDIT-L2-85" riskType="IR_DELTA" level="TIER0" ccy="AUD"/><limit name="CREDIT-L1-24" riskType="IR_DELTA" level="LOCAL" ccy="JPY"/><limit name="CREDIT-L3-23" riskType="VEGA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-CR-700127"><limit name="CREDIT-L1-23" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L1-23" riskType="JTD" level="TIER1" ccy="USD"/><limit name="CREDIT-L2-16" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-CR-700131"><limit name="CREDIT-L1-38" riskType="NOTIONAL" level="TIER1" ccy="EUR"/><limit name="CREDIT-L1-71" riskType="VEGA" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700134"><limit name="EQUITY-L3-90" riskType="VEGA" level="LOCAL" ccy="GBP"/><limit name="EQUITY-L1-92" riskType="JTD" level="LOCAL" ccy="USD"/><limit name="EQUITY-L3-37" riskType="NOTIONAL" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-CR-700135"><limit name="CREDIT-L1-44" riskType="VEGA" level="LOCAL" ccy="JPY"/><limit name="CREDIT-L2-67" riskType="JTD" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-CR-700137"><limit name="CREDIT-L2-15" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L3-98" riskType="JTD" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700138"><limit name="EQUITY-L1-95" riskType="JTD" level="LOCAL" ccy="AUD"/><limit name="EQUITY-L2-11" riskType="VEGA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-RA-700141"><limit name="RATES-L3-62" riskType="JTD" level="TIER0" ccy="JPY"/></breach>
+  <breach id="LG-EQ-700146"><limit name="EQUITY-L2-87" riskType="JTD" level="LOCAL" ccy="AUD"/><limit name="EQUITY-L2-59" riskType="NOTIONAL" level="TIER1" ccy="EUR"/><limit name="EQUITY-L1-23" riskType="IR_DELTA" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-RA-700149"><limit name="RATES-L3-66" riskType="IR_DELTA" level="LOCAL" ccy="CHF"/></breach>
+  <breach id="LG-RA-700153"><limit name="RATES-L1-70" riskType="JTD" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700155"><limit name="EQUITY-L3-87" riskType="IR_DELTA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700159"><limit name="EQUITY-L1-36" riskType="VEGA" level="TIER1" ccy="CHF"/><limit name="EQUITY-L3-90" riskType="JTD" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700164"><limit name="EQUITY-L1-65" riskType="VEGA" level="LOCAL" ccy="JPY"/><limit name="EQUITY-L2-86" riskType="NOTIONAL" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-RA-700165"><limit name="RATES-L2-60" riskType="IR_DELTA" level="TIER1" ccy="GBP"/><limit name="RATES-L2-27" riskType="IR_DELTA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700168"><limit name="EQUITY-L2-72" riskType="JTD" level="LOCAL" ccy="JPY"/><limit name="EQUITY-L3-22" riskType="JTD" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-RA-700171"><limit name="RATES-L1-72" riskType="VEGA" level="LOCAL" ccy="USD"/><limit name="RATES-L2-84" riskType="IR_DELTA" level="TIER0" ccy="CHF"/><limit name="RATES-L1-32" riskType="JTD" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700176"><limit name="EQUITY-L3-68" riskType="NOTIONAL" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-CR-700181"><limit name="CREDIT-L3-14" riskType="NOTIONAL" level="TIER1" ccy="USD"/><limit name="CREDIT-L2-76" riskType="IR_DELTA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-RA-700185"><limit name="RATES-L2-96" riskType="NOTIONAL" level="TIER0" ccy="GBP"/><limit name="RATES-L1-35" riskType="IR_DELTA" level="TIER1" ccy="AUD"/><limit name="RATES-L3-54" riskType="NOTIONAL" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-CR-700190"><limit name="CREDIT-L1-35" riskType="VEGA" level="TIER1" ccy="AUD"/><limit name="CREDIT-L3-64" riskType="NOTIONAL" level="TIER0" ccy="JPY"/></breach>
+  <breach id="LG-RA-700191"><limit name="RATES-L3-32" riskType="IR_DELTA" level="TIER1" ccy="CHF"/><limit name="RATES-L1-23" riskType="JTD" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-CR-700193"><limit name="CREDIT-L2-71" riskType="JTD" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700194"><limit name="EQUITY-L1-33" riskType="VEGA" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-CR-700195"><limit name="CREDIT-L2-30" riskType="JTD" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700196"><limit name="EQUITY-L3-61" riskType="NOTIONAL" level="TIER1" ccy="EUR"/><limit name="EQUITY-L2-66" riskType="NOTIONAL" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-RA-700199"><limit name="RATES-L2-44" riskType="IR_DELTA" level="TIER1" ccy="GBP"/><limit name="RATES-L2-50" riskType="JTD" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700204"><limit name="EQUITY-L3-93" riskType="IR_DELTA" level="TIER0" ccy="AUD"/><limit name="EQUITY-L2-77" riskType="VEGA" level="LOCAL" ccy="GBP"/><limit name="EQUITY-L2-51" riskType="NOTIONAL" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700206"><limit name="EQUITY-L3-85" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="EQUITY-L1-18" riskType="JTD" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-CR-700208"><limit name="CREDIT-L3-41" riskType="JTD" level="LOCAL" ccy="CHF"/></breach>
+  <breach id="LG-CR-700209"><limit name="CREDIT-L2-41" riskType="IR_DELTA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L1-86" riskType="IR_DELTA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-CR-700214"><limit name="CREDIT-L3-68" riskType="NOTIONAL" level="TIER1" ccy="EUR"/><limit name="CREDIT-L2-99" riskType="JTD" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-CR-700216"><limit name="CREDIT-L2-33" riskType="JTD" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L2-62" riskType="IR_DELTA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L3-11" riskType="VEGA" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700220"><limit name="EQUITY-L3-20" riskType="NOTIONAL" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-CR-700221"><limit name="CREDIT-L1-97" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700222"><limit name="CREDIT-L3-85" riskType="VEGA" level="TIER0" ccy="AUD"/><limit name="CREDIT-L3-40" riskType="IR_DELTA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700226"><limit name="EQUITY-L2-90" riskType="IR_DELTA" level="TIER1" ccy="JPY"/><limit name="EQUITY-L1-64" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700231"><limit name="CREDIT-L3-97" riskType="JTD" level="TIER1" ccy="CHF"/><limit name="CREDIT-L2-76" riskType="NOTIONAL" level="TIER1" ccy="USD"/><limit name="CREDIT-L1-10" riskType="JTD" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-CR-700236"><limit name="CREDIT-L2-16" riskType="VEGA" level="LOCAL" ccy="JPY"/><limit name="CREDIT-L1-34" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="CREDIT-L2-57" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700241"><limit name="CREDIT-L1-13" riskType="IR_DELTA" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700243"><limit name="EQUITY-L2-24" riskType="JTD" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-CR-700246"><limit name="CREDIT-L3-97" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L2-27" riskType="JTD" level="TIER0" ccy="CHF"/><limit name="CREDIT-L2-21" riskType="JTD" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-RA-700248"><limit name="RATES-L3-52" riskType="JTD" level="TIER0" ccy="EUR"/><limit name="RATES-L2-39" riskType="IR_DELTA" level="TIER0" ccy="AUD"/><limit name="RATES-L3-53" riskType="IR_DELTA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-RA-700253"><limit name="RATES-L3-30" riskType="IR_DELTA" level="TIER0" ccy="CHF"/><limit name="RATES-L3-38" riskType="IR_DELTA" level="TIER1" ccy="USD"/><limit name="RATES-L3-47" riskType="IR_DELTA" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700257"><limit name="CREDIT-L2-62" riskType="IR_DELTA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L3-85" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L2-47" riskType="VEGA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-CR-700258"><limit name="CREDIT-L2-18" riskType="IR_DELTA" level="TIER0" ccy="USD"/><limit name="CREDIT-L2-85" riskType="VEGA" level="LOCAL" ccy="USD"/><limit name="CREDIT-L3-24" riskType="JTD" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700262"><limit name="EQUITY-L3-29" riskType="JTD" level="TIER0" ccy="USD"/><limit name="EQUITY-L1-32" riskType="JTD" level="TIER1" ccy="USD"/><limit name="EQUITY-L2-30" riskType="IR_DELTA" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-CR-700265"><limit name="CREDIT-L3-25" riskType="VEGA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L1-52" riskType="VEGA" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L1-73" riskType="JTD" level="TIER0" ccy="JPY"/></breach>
+  <breach id="LG-CR-700266"><limit name="CREDIT-L2-85" riskType="NOTIONAL" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L3-15" riskType="JTD" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-RA-700271"><limit name="RATES-L2-50" riskType="IR_DELTA" level="TIER0" ccy="GBP"/><limit name="RATES-L3-39" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/><limit name="RATES-L1-45" riskType="JTD" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-CR-700274"><limit name="CREDIT-L1-29" riskType="IR_DELTA" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L1-54" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L1-77" riskType="IR_DELTA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-CR-700275"><limit name="CREDIT-L3-80" riskType="JTD" level="TIER0" ccy="JPY"/></breach>
+  <breach id="LG-EQ-700277"><limit name="EQUITY-L2-29" riskType="VEGA" level="TIER0" ccy="GBP"/><limit name="EQUITY-L2-10" riskType="VEGA" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-CR-700281"><limit name="CREDIT-L3-13" riskType="VEGA" level="TIER0" ccy="GBP"/><limit name="CREDIT-L2-97" riskType="JTD" level="TIER0" ccy="GBP"/><limit name="CREDIT-L2-42" riskType="JTD" level="TIER1" ccy="USD"/></breach>
+  <breach id="LG-CR-700285"><limit name="CREDIT-L3-95" riskType="JTD" level="TIER1" ccy="AUD"/><limit name="CREDIT-L3-18" riskType="IR_DELTA" level="TIER1" ccy="USD"/><limit name="CREDIT-L3-79" riskType="JTD" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-EQ-700288"><limit name="EQUITY-L1-37" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="EQUITY-L3-55" riskType="NOTIONAL" level="LOCAL" ccy="USD"/><limit name="EQUITY-L3-81" riskType="VEGA" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700292"><limit name="EQUITY-L2-20" riskType="NOTIONAL" level="TIER0" ccy="CHF"/><limit name="EQUITY-L3-22" riskType="NOTIONAL" level="TIER1" ccy="USD"/><limit name="EQUITY-L3-83" riskType="JTD" level="LOCAL" ccy="CHF"/></breach>
+  <breach id="LG-RA-700296"><limit name="RATES-L3-58" riskType="IR_DELTA" level="TIER1" ccy="USD"/><limit name="RATES-L1-65" riskType="IR_DELTA" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-RA-700300"><limit name="RATES-L2-86" riskType="JTD" level="TIER0" ccy="JPY"/><limit name="RATES-L3-17" riskType="JTD" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-RA-700301"><limit name="RATES-L2-61" riskType="JTD" level="LOCAL" ccy="JPY"/><limit name="RATES-L3-24" riskType="JTD" level="LOCAL" ccy="AUD"/><limit name="RATES-L2-65" riskType="VEGA" level="TIER1" ccy="USD"/></breach>
+  <breach id="LG-CR-700303"><limit name="CREDIT-L2-92" riskType="JTD" level="LOCAL" ccy="CHF"/><limit name="CREDIT-L2-36" riskType="IR_DELTA" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700308"><limit name="EQUITY-L1-24" riskType="JTD" level="LOCAL" ccy="EUR"/><limit name="EQUITY-L1-70" riskType="NOTIONAL" level="TIER1" ccy="JPY"/><limit name="EQUITY-L3-17" riskType="JTD" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-CR-700313"><limit name="CREDIT-L1-21" riskType="JTD" level="LOCAL" ccy="CHF"/><limit name="CREDIT-L2-25" riskType="IR_DELTA" level="TIER1" ccy="GBP"/><limit name="CREDIT-L1-12" riskType="JTD" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700318"><limit name="EQUITY-L1-74" riskType="IR_DELTA" level="TIER0" ccy="USD"/><limit name="EQUITY-L2-12" riskType="VEGA" level="LOCAL" ccy="JPY"/><limit name="EQUITY-L3-95" riskType="IR_DELTA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-CR-700319"><limit name="CREDIT-L3-91" riskType="IR_DELTA" level="LOCAL" ccy="USD"/><limit name="CREDIT-L2-72" riskType="VEGA" level="LOCAL" ccy="CHF"/><limit name="CREDIT-L1-94" riskType="IR_DELTA" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700320"><limit name="EQUITY-L2-27" riskType="JTD" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-RA-700325"><limit name="RATES-L2-95" riskType="JTD" level="TIER1" ccy="EUR"/><limit name="RATES-L2-74" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700328"><limit name="CREDIT-L1-70" riskType="IR_DELTA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700331"><limit name="EQUITY-L2-23" riskType="JTD" level="TIER1" ccy="JPY"/><limit name="EQUITY-L2-26" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700335"><limit name="CREDIT-L2-64" riskType="VEGA" level="TIER0" ccy="CHF"/><limit name="CREDIT-L2-13" riskType="VEGA" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-RA-700338"><limit name="RATES-L2-62" riskType="JTD" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-EQ-700343"><limit name="EQUITY-L1-40" riskType="VEGA" level="TIER0" ccy="JPY"/><limit name="EQUITY-L1-91" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-CR-700346"><limit name="CREDIT-L2-36" riskType="VEGA" level="LOCAL" ccy="CHF"/></breach>
+  <breach id="LG-RA-700350"><limit name="RATES-L3-86" riskType="VEGA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-CR-700354"><limit name="CREDIT-L2-95" riskType="NOTIONAL" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L2-34" riskType="NOTIONAL" level="TIER1" ccy="EUR"/><limit name="CREDIT-L3-13" riskType="NOTIONAL" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-RA-700359"><limit name="RATES-L1-16" riskType="JTD" level="TIER0" ccy="AUD"/><limit name="RATES-L1-28" riskType="VEGA" level="TIER0" ccy="CHF"/><limit name="RATES-L2-79" riskType="NOTIONAL" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-RA-700362"><limit name="RATES-L2-76" riskType="VEGA" level="TIER1" ccy="USD"/><limit name="RATES-L2-83" riskType="VEGA" level="TIER0" ccy="CHF"/><limit name="RATES-L3-24" riskType="IR_DELTA" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-RA-700366"><limit name="RATES-L2-16" riskType="VEGA" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700370"><limit name="EQUITY-L3-96" riskType="NOTIONAL" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-RA-700374"><limit name="RATES-L1-43" riskType="JTD" level="LOCAL" ccy="JPY"/><limit name="RATES-L1-95" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="RATES-L3-36" riskType="IR_DELTA" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-EQ-700379"><limit name="EQUITY-L2-27" riskType="NOTIONAL" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-RA-700383"><limit name="RATES-L1-70" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="RATES-L1-52" riskType="NOTIONAL" level="TIER1" ccy="GBP"/><limit name="RATES-L2-75" riskType="JTD" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-RA-700384"><limit name="RATES-L3-44" riskType="JTD" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-CR-700387"><limit name="CREDIT-L1-68" riskType="NOTIONAL" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-RA-700388"><limit name="RATES-L2-97" riskType="IR_DELTA" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-CR-700393"><limit name="CREDIT-L2-48" riskType="NOTIONAL" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-CR-700398"><limit name="CREDIT-L3-10" riskType="VEGA" level="TIER0" ccy="USD"/><limit name="CREDIT-L1-98" riskType="VEGA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-CR-700401"><limit name="CREDIT-L3-50" riskType="JTD" level="TIER1" ccy="EUR"/><limit name="CREDIT-L2-42" riskType="JTD" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-RA-700406"><limit name="RATES-L2-46" riskType="JTD" level="TIER0" ccy="USD"/><limit name="RATES-L2-37" riskType="VEGA" level="TIER1" ccy="GBP"/><limit name="RATES-L3-94" riskType="IR_DELTA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700410"><limit name="EQUITY-L2-46" riskType="VEGA" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-RA-700413"><limit name="RATES-L3-27" riskType="VEGA" level="TIER0" ccy="USD"/><limit name="RATES-L2-38" riskType="NOTIONAL" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-EQ-700414"><limit name="EQUITY-L2-17" riskType="VEGA" level="TIER0" ccy="CHF"/><limit name="EQUITY-L2-87" riskType="IR_DELTA" level="TIER1" ccy="CHF"/><limit name="EQUITY-L3-20" riskType="IR_DELTA" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-RA-700419"><limit name="RATES-L1-98" riskType="VEGA" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-RA-700421"><limit name="RATES-L1-71" riskType="JTD" level="TIER1" ccy="AUD"/><limit name="RATES-L3-58" riskType="NOTIONAL" level="TIER1" ccy="GBP"/><limit name="RATES-L3-86" riskType="IR_DELTA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700426"><limit name="EQUITY-L3-22" riskType="VEGA" level="TIER1" ccy="JPY"/><limit name="EQUITY-L1-66" riskType="VEGA" level="LOCAL" ccy="GBP"/></breach>
+  <breach id="LG-CR-700428"><limit name="CREDIT-L2-24" riskType="IR_DELTA" level="TIER1" ccy="AUD"/><limit name="CREDIT-L1-63" riskType="IR_DELTA" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-RA-700429"><limit name="RATES-L2-65" riskType="NOTIONAL" level="TIER1" ccy="USD"/><limit name="RATES-L1-66" riskType="IR_DELTA" level="TIER0" ccy="JPY"/></breach>
+  <breach id="LG-RA-700434"><limit name="RATES-L3-69" riskType="IR_DELTA" level="TIER1" ccy="EUR"/><limit name="RATES-L1-27" riskType="IR_DELTA" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-CR-700437"><limit name="CREDIT-L3-45" riskType="IR_DELTA" level="TIER1" ccy="GBP"/><limit name="CREDIT-L3-38" riskType="NOTIONAL" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-RA-700441"><limit name="RATES-L1-33" riskType="JTD" level="TIER0" ccy="USD"/><limit name="RATES-L3-84" riskType="NOTIONAL" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-CR-700445"><limit name="CREDIT-L2-72" riskType="VEGA" level="LOCAL" ccy="CHF"/><limit name="CREDIT-L3-56" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="CREDIT-L3-56" riskType="IR_DELTA" level="LOCAL" ccy="JPY"/></breach>
+  <breach id="LG-CR-700446"><limit name="CREDIT-L2-74" riskType="IR_DELTA" level="TIER0" ccy="JPY"/><limit name="CREDIT-L1-49" riskType="JTD" level="LOCAL" ccy="USD"/><limit name="CREDIT-L1-49" riskType="NOTIONAL" level="TIER1" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700448"><limit name="EQUITY-L2-71" riskType="JTD" level="TIER1" ccy="USD"/><limit name="EQUITY-L2-49" riskType="JTD" level="TIER0" ccy="USD"/></breach>
+  <breach id="LG-EQ-700450"><limit name="EQUITY-L1-70" riskType="NOTIONAL" level="LOCAL" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700458"><limit name="EQUITY-L3-14" riskType="IR_DELTA" level="TIER1" ccy="USD"/><limit name="EQUITY-L3-55" riskType="NOTIONAL" level="TIER1" ccy="GBP"/><limit name="EQUITY-L1-83" riskType="IR_DELTA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-CR-700463"><limit name="CREDIT-L3-95" riskType="JTD" level="LOCAL" ccy="EUR"/><limit name="CREDIT-L2-22" riskType="IR_DELTA" level="TIER0" ccy="USD"/></breach>
+  <breach id="LG-CR-700466"><limit name="CREDIT-L1-43" riskType="NOTIONAL" level="TIER0" ccy="CHF"/><limit name="CREDIT-L1-44" riskType="VEGA" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-CR-700467"><limit name="CREDIT-L2-14" riskType="NOTIONAL" level="LOCAL" ccy="AUD"/><limit name="CREDIT-L2-19" riskType="JTD" level="TIER1" ccy="USD"/><limit name="CREDIT-L3-29" riskType="IR_DELTA" level="TIER1" ccy="JPY"/></breach>
+  <breach id="LG-CR-700468"><limit name="CREDIT-L3-18" riskType="JTD" level="TIER0" ccy="GBP"/><limit name="CREDIT-L1-97" riskType="JTD" level="TIER1" ccy="EUR"/><limit name="CREDIT-L2-37" riskType="JTD" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-CR-700469"><limit name="CREDIT-L2-50" riskType="JTD" level="TIER0" ccy="JPY"/><limit name="CREDIT-L3-93" riskType="VEGA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L3-35" riskType="VEGA" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700470"><limit name="EQUITY-L1-30" riskType="IR_DELTA" level="LOCAL" ccy="AUD"/><limit name="EQUITY-L1-74" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="EQUITY-L1-45" riskType="JTD" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-RA-700471"><limit name="RATES-L2-37" riskType="VEGA" level="LOCAL" ccy="JPY"/><limit name="RATES-L1-40" riskType="VEGA" level="TIER0" ccy="USD"/><limit name="RATES-L1-17" riskType="NOTIONAL" level="TIER0" ccy="AUD"/></breach>
+  <breach id="LG-EQ-700473"><limit name="EQUITY-L3-52" riskType="VEGA" level="TIER0" ccy="CHF"/></breach>
+  <breach id="LG-EQ-700476"><limit name="EQUITY-L3-31" riskType="NOTIONAL" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-EQ-700479"><limit name="EQUITY-L3-38" riskType="VEGA" level="LOCAL" ccy="CHF"/><limit name="EQUITY-L3-35" riskType="JTD" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-RA-700481"><limit name="RATES-L1-73" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="RATES-L1-18" riskType="IR_DELTA" level="TIER0" ccy="AUD"/><limit name="RATES-L3-25" riskType="VEGA" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700486"><limit name="EQUITY-L3-18" riskType="VEGA" level="TIER0" ccy="GBP"/><limit name="EQUITY-L1-47" riskType="VEGA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700489"><limit name="EQUITY-L3-11" riskType="NOTIONAL" level="TIER1" ccy="JPY"/><limit name="EQUITY-L1-25" riskType="VEGA" level="LOCAL" ccy="CHF"/><limit name="EQUITY-L1-26" riskType="VEGA" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-EQ-700494"><limit name="EQUITY-L3-52" riskType="NOTIONAL" level="LOCAL" ccy="GBP"/><limit name="EQUITY-L1-48" riskType="NOTIONAL" level="LOCAL" ccy="EUR"/></breach>
+  <breach id="LG-RA-700499"><limit name="RATES-L3-30" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="RATES-L2-83" riskType="NOTIONAL" level="LOCAL" ccy="JPY"/><limit name="RATES-L2-69" riskType="NOTIONAL" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-EQ-700502"><limit name="EQUITY-L1-88" riskType="NOTIONAL" level="TIER0" ccy="GBP"/></breach>
+  <breach id="LG-RA-700504"><limit name="RATES-L1-29" riskType="JTD" level="LOCAL" ccy="AUD"/><limit name="RATES-L3-76" riskType="VEGA" level="TIER1" ccy="USD"/></breach>
+  <breach id="LG-EQ-700505"><limit name="EQUITY-L1-43" riskType="NOTIONAL" level="LOCAL" ccy="CHF"/></breach>
+  <breach id="LG-RA-700510"><limit name="RATES-L3-46" riskType="JTD" level="TIER1" ccy="EUR"/></breach>
+  <breach id="LG-CR-700511"><limit name="CREDIT-L3-79" riskType="JTD" level="LOCAL" ccy="GBP"/><limit name="CREDIT-L2-82" riskType="IR_DELTA" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-CR-700512"><limit name="CREDIT-L1-86" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="CREDIT-L2-70" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="CREDIT-L2-12" riskType="JTD" level="TIER0" ccy="EUR"/></breach>
+  <breach id="LG-CR-700517"><limit name="CREDIT-L1-96" riskType="IR_DELTA" level="TIER0" ccy="GBP"/><limit name="CREDIT-L3-12" riskType="NOTIONAL" level="TIER0" ccy="USD"/><limit name="CREDIT-L1-70" riskType="JTD" level="LOCAL" ccy="USD"/></breach>
+  <breach id="LG-RA-700520"><limit name="RATES-L1-36" riskType="VEGA" level="LOCAL" ccy="AUD"/><limit name="RATES-L2-19" riskType="NOTIONAL" level="TIER0" ccy="EUR"/><limit name="RATES-L1-28" riskType="IR_DELTA" level="TIER1" ccy="CHF"/></breach>
+  <breach id="LG-RA-700521"><limit name="RATES-L1-69" riskType="IR_DELTA" level="TIER0" ccy="USD"/><limit name="RATES-L3-70" riskType="IR_DELTA" level="TIER1" ccy="GBP"/></breach>
+  <breach id="LG-CR-700525"><limit name="CREDIT-L1-16" riskType="VEGA" level="TIER0" ccy="EUR"/><limit name="CREDIT-L3-82" riskType="IR_DELTA" level="TIER0" ccy="CHF"/></breach>
+</context>

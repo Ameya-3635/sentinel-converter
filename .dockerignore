@@ -1,0 +1,9 @@
+target/*
+!target/sentinel-converter-1.0.0-SNAPSHOT-exec.jar
+
+.git
+.gitignore
+.gitattributes
+docs
+out
+*.md
